@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"updatemediawiki": "UpdateMediaWiki",
+	"updatemediawiki-desc": "خاص صفحے راہیں MediaWiki تازہ کرݨ ݙیندا ہے",
+	"updatemediawiki-current": "موجودہ ورژن $1",
+	"updatemediawiki-update-nofound": "کوئی تازہ کاری دستیاب کائنی ہے",
+	"updatemediawiki-update-found": "نویں تازہ کاری لبھ ڳئی: $1",
+	"updatemediawiki-update-downloading": "نویں تازہ کاری ڈاؤن لوڈ تھیندی پئی ہے",
+	"updatemediawiki-update-saved": "تازہ کاری ڈاؤن لوڈ تے محفوظ تھی ڳئی",
+	"updatemediawiki-update-exist": "تازہ کاری پہلے توں ڈاؤن لوڈ ہے",
+	"updatemediawiki-update-copyready": "نقل تیار ہے",
+	"updatemediawiki-update-database": "ہݨ ڈیٹا بیس تازہ کرو؟",
+	"updatemediawiki-update-updateready": "تازہ کاری تیار ہے",
+	"updatemediawiki-update-install": "ہݨ تنصیب کرو؟",
+	"updatemediawiki-update-updated": "MediaWiki ورژن $1 تئیں تازہ تھی گیا",
+	"updatemediawiki-update-error": "تازہ ترین اجرا کائنی لبھ سڳے",
+	"updatemediawiki-update-aborted": "نویں تازہ کاری محفوظ کائنی تھی سڳی۔ عمل روک ݙتا گیا"
+}
