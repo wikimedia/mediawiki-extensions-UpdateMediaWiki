@@ -2,10 +2,12 @@
 	"@metadata": {
 		"authors": [
 			"Beginneruser",
-			"FarsiNevis"
+			"FarsiNevis",
+			"LProfo"
 		]
 	},
 	"updatemediawiki": "روزآمدسازی مدیاویکی",
+	"updatemediawiki-current": "نسخهٔ کنونی $1",
 	"updatemediawiki-update-nofound": "هیچ روزآمدسازی‌ای موجود نیست",
 	"updatemediawiki-update-downloading": "در حال بارگیری روزآمدسازی جدید",
 	"updatemediawiki-update-exist": "روزآمدسازی از قبل بارگیری شده است",
